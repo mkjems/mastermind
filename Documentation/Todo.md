@@ -237,7 +237,7 @@ else is built on top of this one board.
 
 Goal: Deploy Mastermind as a parallel project on the same Hetzner VPS as
 Gunfight, following
-[How-to-deploy-parallel-project-on-vps.md](How-to-deploy-parallel-project-on-vps.md):
+[deploy-new-app.md](https://github.com/mkjems/infrastructure/blob/main/docs/deploy-new-app.md):
 GitHub Actions builds and pushes a GHCR image, the VPS pulls it with Docker
 Compose from `/opt/mastermind`, and Caddy routes `mastermind.mkjems.dk` to a
 unique private localhost port.
